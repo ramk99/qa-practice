@@ -1,1 +1,2 @@
 Login test case 1 
+Search test case 1 
